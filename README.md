@@ -37,7 +37,7 @@ crewai-real-estate-agents/
 
 ```bash
 # 1. Clone o repositório
-git clone [https://github.com/SEU-USUARIO/crewai-real-estate-agents.git](https://github.com/SEU-USUARIO/crewai-real-estate-agents.git)
+git clone [https://github.com/ThaylorSouza/crewai-real-estate-agents.git](https://github.com/SEU-USUARIO/crewai-real-estate-agents.git)
 cd crewai-real-estate-agents
 
 # 2. Crie e ative o ambiente virtual
