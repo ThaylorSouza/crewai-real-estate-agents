@@ -60,5 +60,3 @@ python imoveis.py
 
 Depois, abra o notebook `recomendacao_imoveis.ipynb` no VS Code ou Jupyter e execute as células para gerar o relatório final.
 ````[cite: 6, 7, 8]
-
-Lembre-se apenas de trocar `SEU-USUARIO` pelo seu nome de usuário do GitHub antes de fazer o `git push`.
